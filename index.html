@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign Stamp Toolkit — Privacy Policy / 隐私政策</title>
+<style>
+  body { font-family: "Segoe UI", system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; color: #1a1a1a; line-height: 1.65; background: #fff; }
+  .lang { position: fixed; top: 12px; right: 16px; }
+  .lang button { padding: 6px 14px; border: 1px solid #ccc; background: #fff; cursor: pointer; font-size: 14px; }
+  .lang button.on { background: #1a1a1a; color: #fff; border-color: #1a1a1a; }
+  h1 { font-size: 1.5em; margin-top: 40px; }
+  h2 { font-size: 1.1em; margin-top: 28px; }
+  strong { background: #f2f7ff; padding: 0 2px; }
+  code { background: #f4f4f4; padding: 1px 5px; border-radius: 3px; font-size: 0.9em; }
+  .en, .zh { display: none; }
+  body.en .en { display: block; }
+  body.zh .zh { display: block; }
+</style>
+</head>
+<body class="en">
+<div class="lang">
+  <button id="btn-en" onclick="setLang('en')">English</button>
+  <button id="btn-zh" onclick="setLang('zh')">简体中文</button>
+</div>
+
+<!-- ───────── English ───────── -->
+<div class="en">
+<h1>Sign Stamp Toolkit Privacy Policy</h1>
+<p><strong>Effective date: December 25, 2026</strong></p>
+
+<p>Sign Stamp Toolkit (the "App") respects and protects your privacy. This policy explains what information the App handles and how.</p>
+
+<h2>Information we collect: none</h2>
+<p>The App <strong>does not collect, store or upload any personal data</strong>:</p>
+<ul>
+  <li>No ads, analytics or tracking components</li>
+  <li>The App itself does not establish any network connection and never sends your documents or data to any server</li>
+  <li>All processing (PDF conversion, stamping, watermarking, signing, redaction) happens <strong>entirely on your device</strong></li>
+</ul>
+
+<h2>Data stored locally on your device</h2>
+<p>The App saves the following in its local application data folder (only to restore your preferences and keep the app working):</p>
+<ul>
+  <li><strong>Operation history</strong> (<code>pdfHistory.jsonl</code>) — file names, timestamps and result status of operations you performed, for the in-app history panel and reports. It never leaves your device.</li>
+  <li><strong>Authorization records</strong> (<code>pdf-auth.json</code>) — which folders/files you granted the App access to, so permissions are remembered.</li>
+  <li><strong>Activation record</strong> (<code>activation.json</code>) — your license/activation status and a locally derived device identifier used to bind the license to this computer.</li>
+  <li><strong>Certificate secret</strong> (<code>cert-secrets.json</code>) — if you opt in to "remember password", your signing certificate password is stored encrypted with Windows user-account protection (DPAPI) and can only be decrypted by your Windows user account on this computer.</li>
+</ul>
+<p>Your PDF documents and certificate files themselves are <strong>never copied or transmitted anywhere</strong> — they are only read from the location you choose and written to the output location you choose. Uninstalling the packaged (Microsoft Store) version removes this data.</p>
+
+<h2>Microsoft Store license check (Store version only)</h2>
+<p>If you installed the App from the Microsoft Store, the App queries the Windows Store service to verify your purchase/license status (trial expiry, refunds). This is handled by Windows itself; the App does not send document content or personal files. The direct-download version instead uses an activation code and does not perform this check.</p>
+
+<h2>Word conversion</h2>
+<p>Word-to-PDF conversion uses the Microsoft Word installation already on your computer via official local automation interfaces. Documents are not uploaded to any cloud service.</p>
+
+<h2>Permissions</h2>
+<p>The App runs as a full-trust desktop application. It only reads files and folders you explicitly choose (via file picker or drag-and-drop), and only writes to the output location you specify.</p>
+
+<h2>Policy changes</h2>
+<p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions, contact x774607379@gmail.com.</p>
+</div>
+
+<!-- ───────── 简体中文 ───────── -->
+<div class="zh">
+<h1>签章工具隐私政策</h1>
+<p><strong>生效日期：2026 年 12 月 25 日</strong></p>
+
+<p>签章工具（下称"本应用"）尊重并保护你的隐私。本政策说明本应用处理哪些信息，以及如何处理。</p>
+
+<h2>我们收集的信息：无</h2>
+<p>本应用<strong>不收集、不存储、不上传任何个人数据</strong>：</p>
+<ul>
+  <li>不包含广告、分析统计（analytics）或追踪组件</li>
+  <li>本应用自身不建立任何网络连接，绝不向任何服务器发送你的文档或数据</li>
+  <li>所有处理（PDF 转换、盖章、水印、签名、涂黑）均<strong>完全在你的设备本地完成</strong></li>
+</ul>
+
+<h2>本地存储的数据</h2>
+<p>本应用在本地应用数据文件夹保存以下内容（仅用于恢复你的使用习惯和维持应用正常工作）：</p>
+<ul>
+  <li><strong>操作历史</strong>（<code>pdfHistory.jsonl</code>）——你执行过的操作的文件名、时间与结果状态，用于应用内历史面板和报告，永远不会离开你的设备。</li>
+  <li><strong>授权记录</strong>（<code>pdf-auth.json</code>）——你授予本应用访问的文件夹/文件清单，用于记住授权。</li>
+  <li><strong>激活记录</strong>（<code>activation.json</code>）——你的许可/激活状态，以及用于把许可绑定到本机的本地设备标识。</li>
+  <li><strong>证书密码</strong>（<code>cert-secrets.json</code>）——仅当你勾选"记住密码"时，签名证书密码会以 Windows 账户级加密（DPAPI）保存，只能被本机当前 Windows 用户解密。</li>
+</ul>
+<p>你的 PDF 文档与证书文件本身<strong>绝不会被复制或传输到任何地方</strong>——只从你选择的位置读取、写入你指定的输出位置。卸载打包版（微软商店版）将一并删除这些数据。</p>
+
+<h2>微软商店许可证校验（仅商店版）</h2>
+<p>若你从微软商店安装本应用，应用会通过 Windows 商店服务查询你的购买/许可状态（试用到期、退款）。该查询由 Windows 自身完成；本应用不发送文档内容或个人文件。官网直装版本使用激活码授权，不做此项查询。</p>
+
+<h2>Word 转换</h2>
+<p>Word 转 PDF 通过本机已安装的 Microsoft Word 的官方本地自动化接口完成，文档不会上传到任何云服务。</p>
+
+<h2>权限说明</h2>
+<p>本应用以完全信任（full trust）桌面应用方式运行。它只读取你明确选择的文件与文件夹（通过文件选择器或拖放），只写入你指定的输出位置。</p>
+
+<h2>政策变更</h2>
+<p>若有变更，将在此页面更新并注明新的生效日期。</p>
+
+<h2>联系方式</h2>
+<p>如有隐私相关问题，请通过 x774607379@gmail.com 联系。</p>
+</div>
+
+<script>
+function setLang(l) {
+  document.body.className = l;
+  document.getElementById("btn-en").className = l === "en" ? "on" : "";
+  document.getElementById("btn-zh").className = l === "zh" ? "on" : "";
+  try { localStorage.setItem("sst-privacy-lang", l); } catch (e) {}
+}
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("sst-privacy-lang"); } catch (e) {}
+  setLang(saved === "zh" ? "zh" : "en");
+})();
+</script>
+</body>
+</html>
